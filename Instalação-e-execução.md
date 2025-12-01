@@ -1,41 +1,55 @@
-Esta página descreve como preparar o ambiente e rodar a aplicação Fleet NOx EDA em modo local.
+## Instalação e execução
 
-Pré-requisitos
+Esta página descreve como preparar o ambiente e rodar a aplicação **Fleet NOx EDA** em modo local.
 
--Python 3.12 instalado
+### Pré-requisitos
 
--Acesso a um terminal (PowerShell, CMD, bash etc.)
+- Python 3.12 instalado  
+- Acesso a um terminal (PowerShell, CMD, bash etc.)  
+- Navegador web atualizado (Chrome, Firefox ou equivalente)  
 
--Navegador web atualizado (Chrome, Firefox ou equivalente)
-
-Clonar o repositório
+### Clonar o repositório
 
 No terminal, execute:
 
-git clone https://github.com/sebastianquispearias/INF2102---PROJETO-FINAL-DE-PROGRAMACAO---2025.2---3WA.git
+    git clone https://github.com/sebastianquispearias/INF2102---PROJETO-FINAL-DE-PROGRAMACAO---2025.2---3WA.git
+    cd INF2102---PROJETO-FINAL-DE-PROGRAMACAO---2025.2---3WA
 
-cd INF2102---PROJETO-FINAL-DE-PROGRAMACAO---2025.2---3WA
+### Instalar dependências
 
-Instalar dependências
+Ainda no diretório do projeto:
 
-Com o ambiente virtual ativado (se você usar um) e já dentro da pasta do projeto, execute:
+    pip install -r requirements.txt
 
-pip install -r requirements.txt
+Se preferir usar ambiente virtual:
 
-Executar a aplicação
+    python -m venv .venv
 
-Ainda no mesmo diretório, execute:
+Ativar no Windows (PowerShell):
 
-streamlit run app.py
+    .venv\Scripts\Activate.ps1
 
-O Streamlit mostrará, no terminal, um endereço local (por exemplo, http://localhost:8501/
-).
+Ativar no Linux/macOS (bash):
+
+    source .venv/bin/activate
+
+Depois da ativação, instale as dependências:
+
+    pip install -r requirements.txt
+
+### Executar a aplicação
+
+No mesmo diretório do projeto:
+
+    streamlit run app.py
+
+O Streamlit mostrará, no terminal, um endereço local (por exemplo, `http://localhost:8501`).  
 Abra esse endereço no navegador para acessar a interface da aplicação.
 
-Dados de exemplo
+### Dados de exemplo
 
 O repositório inclui um arquivo de exemplo em:
 
-sample_data/demo_fleet.csv
+    sample_data/demo_fleet.csv
 
 Ele pode ser usado para testar a aplicação mesmo sem dados reais de frota.
