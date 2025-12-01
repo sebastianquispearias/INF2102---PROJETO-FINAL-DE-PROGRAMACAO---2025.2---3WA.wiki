@@ -2,11 +2,11 @@ Esta página descreve como preparar o ambiente e rodar a aplicação Fleet NOx E
 
 Pré-requisitos
 
-Python 3.12 instalado
+-Python 3.12 instalado
 
-Acesso a um terminal (PowerShell, CMD, bash etc.)
+-Acesso a um terminal (PowerShell, CMD, bash etc.)
 
-Navegador web atualizado (Chrome, Firefox ou equivalente)
+-Navegador web atualizado (Chrome, Firefox ou equivalente)
 
 Clonar o repositório
 
